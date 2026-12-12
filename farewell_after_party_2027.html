@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080b14">
+<title>The Final Chapter | Farewell After Party 2027</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=DM+Sans:wght@300;400;500;600&display=swap');
+:root{--bg:#080b14;--panel:#101725;--blue:#172b49;--silver:#d9e0eb;--muted:#9ba9bd;--gold:#b9a77a;--line:rgba(210,222,240,.18)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% -15%,#1c3152 0%,#0b1220 38%,var(--bg) 75%);color:#eef2f8;font-family:'DM Sans',sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.18;background-image:radial-gradient(#dce7f7 0.6px,transparent .8px);background-size:38px 38px;mask-image:linear-gradient(to bottom,black,transparent 85%);z-index:0}
+a{color:inherit}.serif{font-family:'Cormorant Garamond',serif}.eyebrow{font-size:.68rem;letter-spacing:.34em;text-transform:uppercase;color:#b8c6d9}.wrap{width:min(1100px,calc(100% - 42px));margin:auto;position:relative;z-index:1}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:25px 0;border-bottom:1px solid var(--line);font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:#b9c7da}.nav b{font-weight:500;color:#edf2fa}.nav span:last-child{color:var(--gold)}
+.hero{min-height:690px;display:grid;place-items:center;text-align:center;padding:90px 0 100px;position:relative}.hero:before,.hero:after{content:"";position:absolute;width:330px;height:330px;border:1px solid rgba(185,167,122,.13);border-radius:50%;top:50%;left:50%;transform:translate(-50%,-50%);pointer-events:none}.hero:after{width:390px;height:390px;border-color:rgba(210,222,240,.08)}
+.hero-content{position:relative;z-index:1}.crest{width:64px;height:64px;border:1px solid rgba(217,224,235,.55);transform:rotate(45deg);margin:0 auto 38px;display:grid;place-items:center;color:var(--gold)}.crest span{transform:rotate(-45deg);font-family:Georgia;font-size:24px}
+h1{font-size:clamp(3.8rem,10vw,8.5rem);font-weight:300;line-height:.82;letter-spacing:-.055em;margin:28px 0 20px;background:linear-gradient(110deg,#fff 5%,#aab9cf 42%,#f7f2e8 70%,#879ab5 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.subtitle{font-family:'Cormorant Garamond',serif;font-size:clamp(1.2rem,3vw,1.9rem);letter-spacing:.16em;color:#c7d1df;text-transform:uppercase}.hero-rule{width:70px;height:1px;background:var(--gold);margin:30px auto}.hero-date{letter-spacing:.22em;font-size:.75rem;color:#d4dce8}.hero-note{font-family:'Cormorant Garamond',serif;font-size:1.35rem;font-style:italic;color:#aebbd0;margin-top:25px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:15px 25px;border:1px solid rgba(217,224,235,.55);text-decoration:none;text-transform:uppercase;letter-spacing:.16em;font-size:.68rem;color:#f4f6fa;background:rgba(255,255,255,.035);transition:.3s;cursor:pointer}.btn:hover{background:#d9e0eb;color:#0a1020;box-shadow:0 0 35px #9fb4d333}
+section{padding:92px 0;border-top:1px solid var(--line)}.section-head{text-align:center;margin-bottom:48px}.section-head h2{font-size:clamp(2.6rem,6vw,4.6rem);font-weight:300;margin:10px 0;color:#e8edf5}.section-head p{color:var(--muted);font-size:.9rem}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.tile{padding:30px;background:linear-gradient(145deg,rgba(29,48,76,.72),rgba(13,20,33,.78));border:1px solid var(--line);min-height:150px}.tile .label{font-size:.63rem;letter-spacing:.23em;color:#aebbd0;text-transform:uppercase}.tile .value{font-family:'Cormorant Garamond',serif;font-size:1.8rem;margin-top:12px;color:#f0f3f8}.tile p{color:#9eacc0;font-size:.85rem;line-height:1.7;margin-bottom:0}
+.experience{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.experience div{text-align:center;padding:28px 15px;border:1px solid var(--line);background:rgba(16,23,37,.55)}.experience .symbol{font-size:1.5rem;color:var(--gold)}.experience h3{font-family:'Cormorant Garamond',serif;font-size:1.45rem;font-weight:500;margin:13px 0 5px}.experience p{font-size:.75rem;color:var(--muted);line-height:1.6;margin:0}
+.payment{max-width:700px;margin:auto;border:1px solid rgba(185,167,122,.42);background:linear-gradient(135deg,rgba(28,44,68,.86),rgba(10,15,25,.9));padding:40px;text-align:center}.amount{font-family:'Cormorant Garamond',serif;font-size:clamp(3rem,8vw,5rem);color:#f0e7d3;line-height:1.1}.per{font-size:.7rem;letter-spacing:.2em;color:#aebbd0;text-transform:uppercase}.steps{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:30px}.step{padding:20px;border:1px solid var(--line)}.step strong{display:block;font-family:'Cormorant Garamond',serif;font-size:2rem;font-weight:400;color:#e4eaf3}.step span{font-size:.72rem;color:#aebbd0;letter-spacing:.08em}
+.notes{max-width:690px;margin:auto;display:grid;gap:13px}.note{padding:16px 20px;border-left:2px solid var(--gold);background:rgba(255,255,255,.035);color:#c6d0df;font-size:.88rem}
+.countdown{display:flex;justify-content:center;gap:12px;margin:35px 0}.count{min-width:76px;padding:15px 10px;border:1px solid var(--line);background:#0c1422}.count b{display:block;font-family:'Cormorant Garamond',serif;font-size:2rem;font-weight:400}.count small{font-size:.58rem;letter-spacing:.15em;color:#9eacc0}
+.rsvp{text-align:center;padding:70px 25px;background:linear-gradient(135deg,rgba(26,43,69,.75),rgba(11,17,29,.82));border:1px solid var(--line)}.rsvp h2{font-size:clamp(2.8rem,7vw,5rem);font-weight:300;margin:12px 0}.rsvp p{color:#aebbd0;max-width:520px;margin:0 auto 25px;line-height:1.8;font-size:.9rem}
+footer{text-align:center;padding:48px 0 55px;color:#8492a7;font-size:.7rem;letter-spacing:.14em;line-height:2}footer strong{display:block;color:#dce4ef;font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:400;letter-spacing:.1em}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s ease}.reveal.visible{opacity:1;transform:none}
+#envelope{position:fixed;inset:0;background:radial-gradient(ellipse at center,#1a2c49,#080b14 70%);z-index:10;display:grid;place-items:center;transition:opacity .9s,visibility .9s;padding:24px}#envelope.hide{opacity:0;visibility:hidden;pointer-events:none}.env-wrap{text-align:center;width:min(440px,100%)}.env-wrap .eyebrow{margin-bottom:24px}.envelope{height:230px;max-width:360px;margin:0 auto 28px;position:relative;cursor:pointer;filter:drop-shadow(0 22px 35px #0008);transition:transform .4s}.envelope:hover{transform:translateY(-5px)}.env-back{position:absolute;inset:0;background:linear-gradient(145deg,#344969,#17263d);border:1px solid #71819a}.env-flap{position:absolute;inset:0;background:linear-gradient(145deg,#526784,#263b59);clip-path:polygon(0 0,100% 0,50% 58%);transform-origin:top;transition:transform .8s;z-index:3}.env-front{position:absolute;inset:0;background:linear-gradient(145deg,#263a58,#101b2c);clip-path:polygon(0 0,50% 58%,100% 0,100% 100%,0 100%);z-index:4}.seal{position:absolute;z-index:5;left:50%;top:54%;transform:translate(-50%,-50%);width:54px;height:54px;border-radius:50%;background:linear-gradient(145deg,#d9d0bc,#8e8066);color:#172033;display:grid;place-items:center;font-family:'Cormorant Garamond',serif;font-size:1.5rem;border:2px solid #e7dfd0}.envelope.open .env-flap{transform:rotateX(180deg);z-index:1}.env-hint{font-size:.68rem;letter-spacing:.2em;color:#aebbd0;text-transform:uppercase}.env-wrap h2{font:300 2.3rem 'Cormorant Garamond',serif;margin:0 0 10px}.env-wrap p{font-size:.8rem;color:#aebbd0;margin:0 0 25px}
+@media(max-width:700px){.wrap{width:min(100% - 30px,1100px)}.hero{min-height:610px;padding:70px 0}.hero:before{width:260px;height:260px}.hero:after{width:310px;height:310px}.grid{grid-template-columns:1fr}.experience{grid-template-columns:repeat(2,1fr)}section{padding:70px 0}.payment{padding:28px 18px}.steps{gap:8px}.countdown{gap:6px}.count{min-width:63px;padding:12px 6px}.count b{font-size:1.65rem}.nav{font-size:.58rem;letter-spacing:.1em}.nav span:last-child{max-width:110px;text-align:right}}
+</style>
+</head>
+<body>
+<div id="envelope">
+ <div class="env-wrap">
+  <div class="eyebrow">A private invitation · 2027</div>
+  <h2 class="serif">A final chapter awaits.</h2>
+  <p>Some memories deserve one last celebration.</p>
+  <div class="envelope" id="env" role="button" tabindex="0" aria-label="Open invitation">
+   <div class="env-back"></div><div class="env-flap"></div><div class="env-front"></div><div class="seal">M</div>
+  </div>
+  <div class="env-hint">Tap the seal to open your invitation</div>
+ </div>
+</div>
+<header class="wrap nav"><b>MODERN B.P. PUBLIC SCHOOL</b><span>Private celebration · 2027</span></header>
+<main>
+ <div class="wrap">
+  <section class="hero" style="border:0">
+   <div class="hero-content">
+    <div class="crest"><span>M</span></div>
+    <div class="eyebrow">One school · Countless memories</div>
+    <h1 class="serif">THE FINAL<br>CHAPTER</h1>
+    <div class="subtitle">Farewell After Party 2027</div>
+    <div class="hero-rule"></div>
+    <div class="hero-date">07 JANUARY 2027 &nbsp;·&nbsp; 12:00 PM — 05:00 PM</div>
+    <div class="hero-note">One last time. One more memory.</div>
+    <div class="countdown" id="countdown">
+     <div class="count"><b id="days">--</b><small>DAYS</small></div><div class="count"><b id="hours">--</b><small>HOURS</small></div><div class="count"><b id="minutes">--</b><small>MINUTES</small></div><div class="count"><b id="seconds">--</b><small>SECONDS</small></div>
+    </div>
+    <a class="btn" href="#celebration">Discover the evening <span>↓</span></a>
+   </div>
+  </section>
+  <section id="celebration" class="reveal">
+   <div class="section-head"><div class="eyebrow">The details</div><h2 class="serif">The Celebration</h2><p>An afternoon made for the memories that stay.</p></div>
+   <div class="grid">
+    <div class="tile"><div class="label">The occasion</div><div class="value">Farewell After Party 2027</div><p>A private celebration of the journey, friendships and school days we shared.</p></div>
+    <div class="tile"><div class="label">Date & time</div><div class="value">Thursday, 7 January</div><p>12:00 PM – 05:00 PM</p></div>
+    <div class="tile"><div class="label">The venue</div><div class="value">Hotel Amar Palace</div><p>Dr. Rajendra Prasad Road</p></div>
+    <div class="tile"><div class="label">The atmosphere</div><div class="value">One unforgettable afternoon</div><p>Good food, music, conversations and moments with your school friends.</p></div>
+   </div>
+  </section>
+  <section class="reveal">
+   <div class="section-head"><div class="eyebrow">What awaits</div><h2 class="serif">The Experience</h2><p>Everything for a memorable afternoon.</p></div>
+   <div class="experience">
+    <div><div class="symbol">✧</div><h3>Private Hall</h3><p>A private banquet setting for our celebration.</p></div>
+    <div><div class="symbol">♫</div><h3>Music & Vibes</h3><p>Music, energy and a dance floor to remember.</p></div>
+    <div><div class="symbol">◇</div><h3>Food & Refreshments</h3><p>Food and refreshments included.</p></div>
+    <div><div class="symbol">∞</div><h3>Lasting Memories</h3><p>One more chapter with familiar faces.</p></div>
+   </div>
+  </section>
+  <section class="reveal">
+   <div class="section-head"><div class="eyebrow">Entry & contribution</div><h2 class="serif">Your Celebration Pass</h2><p>Participation contribution per person.</p></div>
+   <div class="payment">
+    <div class="eyebrow">Total charges</div><div class="amount">₹1,400</div><div class="per">Per person</div>
+    <div class="steps">
+     <div class="step"><strong>₹500</strong><span>ADVANCE · BEFORE 31 DECEMBER</span></div>
+     <div class="step"><strong>₹900</strong><span>REMAINING · BEFORE 7 JANUARY</span></div>
+    </div>
+    <p style="color:#aebbd0;font-size:.78rem;line-height:1.7;margin:24px 0 0">Advance payment is required to confirm your participation.</p>
+   </div>
+  </section>
+  <section class="reveal">
+   <div class="section-head"><div class="eyebrow">A few important notes</div><h2 class="serif">Before You Arrive</h2></div>
+   <div class="notes">
+    <div class="note">Private invitation only.</div><div class="note">No smoking.</div><div class="note">No alcohol.</div><div class="note">Come ready for an afternoon of music, fun and good memories.</div>
+   </div>
+  </section>
+  <section class="reveal">
+   <div class="rsvp">
+    <div class="eyebrow">Your presence completes the memory</div>
+    <h2 class="serif">Will You Be There?</h2>
+    <p>Confirm your attendance through the official RSVP form. We look forward to celebrating one last time together.</p>
+    <!-- Replace the # below with your Google Form URL before publishing. -->
+    <a class="btn" id="rsvpButton" href="https://docs.google.com/forms/d/e/1FAIpQLSeDJvCl1wMZ-6-Fk_LO7y0-psT3BZaG8smZAafivYzk0uLWmA/viewform?usp=header" target="_blank" rel="noopener">Confirm Your Attendance ↗</a>
+    <p id="rsvpHint" style="font-size:.68rem;margin-top:17px;color:#8998ad">Your RSVP will open in Google Forms.</p>
+   </div>
+  </section>
+ </div>
+</main>
+<footer><strong class="serif">SEE YOU ON THE DANCE FLOOR.</strong>MODERN B.P. PUBLIC SCHOOL<br>FAREWELL AFTER PARTY 2027<br><span style="color:#65748a">ONE SCHOOL. COUNTLESS MEMORIES. ONE LAST CELEBRATION.</span></footer>
+<script>
+const cover=document.getElementById('envelope'), env=document.getElementById('env');
+function openInvite(){env.classList.add('open');setTimeout(()=>cover.classList.add('hide'),650)}
+env.addEventListener('click',openInvite);env.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openInvite()}});
+const target=new Date('2027-01-07T12:00:00+05:30').getTime();
+function tick(){let d=Math.max(0,target-Date.now());const vals={days:Math.floor(d/86400000),hours:Math.floor(d%86400000/3600000),minutes:Math.floor(d%3600000/60000),seconds:Math.floor(d%60000/1000)};Object.entries(vals).forEach(([k,v])=>document.getElementById(k).textContent=String(v).padStart(2,'0'))}
+tick();setInterval(tick,1000);
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+</script>
+</body>
+</html>
